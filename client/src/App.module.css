@@ -1,0 +1,19 @@
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+}
+
+.left {
+  width: 30%;
+  border-right: 1px solid #1e293b;
+}
+
+.right {
+  width: 70%;
+}

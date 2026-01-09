@@ -1,0 +1,13 @@
+.header {
+  height: 54px;
+  width: 100%;
+  padding-left: 24px;
+  display: flex;
+  align-items: center;
+
+  font-size: 28px;
+  font-weight: 600;
+
+  background: linear-gradient(90deg, #020617, #0f172a);
+  border-bottom: 1px solid #1e293b;
+}

@@ -1,0 +1,46 @@
+.panel {
+  height: 100%;
+  padding: 24px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  background: #020617;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.textarea {
+  flex: 1;
+  resize: none;
+
+  padding: 14px;
+  font-size: 15px;
+
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: #fff;
+
+  outline: none;
+}
+
+.button {
+  height: 44px;
+  border-radius: 10px;
+  border: none;
+
+  background: #22c55e;
+  color: #020617;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.button:hover {
+  opacity: 0.9;
+}

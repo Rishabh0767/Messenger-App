@@ -1,0 +1,56 @@
+.panel {
+  height: 100%;
+  padding: 24px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: linear-gradient(180deg, #020617, #0f172a);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge {
+  background: #ef4444;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.toggle {
+  margin-top: 14px;
+  height: 42px;
+
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: #fff;
+
+  cursor: pointer;
+}
+
+.list {
+  margin-top: 20px;
+  flex: 1;
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  padding: 12px;
+  border-radius: 10px;
+
+  background: #020617;
+  border: 1px solid #334155;
+}
+
+.empty {
+  opacity: 0.6;
+}
