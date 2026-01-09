@@ -17,3 +17,23 @@
 .right {
   width: 70%;
 }
+.status {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.success {
+  background: #22c55e;
+  color: #020617;
+  padding: 10px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.error {
+  background: #ef4444;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-weight: 600;
+}
